@@ -57,26 +57,11 @@ bool return_book(){
         return false;
     }
 }
-
-
 };
 int main(){
      Book b1(101, "OOP with C++", "Bjarne Stroustrup");
-     
-    cout << "Initially available? " << b1.isAvailable() << endl;
+     Book b2(102,"Missed IIT kissed RAUSSSIA","CHETAN BHAGAT");
 
-    cout << "Issuing book..." << endl;
-    cout << "Issue success? " << b1.issue() << endl;
 
-    cout << "Available after issue? " << b1.isAvailable() << endl;
-
-    cout << "Issuing again..." << endl;
-    cout << "Issue success? " << b1.issue() << endl;
-
-    cout << "Returning book..." << endl;
-    cout << "Return success? " << b1.return_book() << endl;
-
-    cout << "Returning again..." << endl;
-    cout << "Return success? " << b1.return_book() << endl;
 return 0;
 }
